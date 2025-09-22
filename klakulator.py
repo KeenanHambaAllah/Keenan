@@ -1,6 +1,3 @@
-#nama : M Juang K P A
-#NIM :2511511012
-#lokal : Pengenalan teknik komputer, teknik komputer B.
 
 def kalkulator():
     while True: #menciptakan loop takkan berhenti kecuali ada 'break'.
@@ -51,3 +48,4 @@ kalkulator()
 #semoga dapat nilai 100
 #hashtag A+
 #insyallah jadi hacker andal
+
