@@ -1,3 +1,6 @@
+#Kelompok 6
+#M. Farrel Al Khaisan_2511512040
+#M. Juang Keenan Purnatama A_2511511012
 
 def kalkulator():
     while True: #menciptakan loop takkan berhenti kecuali ada 'break'.
@@ -48,4 +51,5 @@ kalkulator()
 #semoga dapat nilai 100
 #hashtag A+
 #insyallah jadi hacker andal
+
 
